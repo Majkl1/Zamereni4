@@ -36,9 +36,9 @@ public class ThreadsBasics {
             System.out.println(Thread.currentThread().getName() + " is finished");
         };
 
-        Thread ovladačAlfreda = new Thread(alfred);
-        ovladačAlfreda.setName("Alfred");
-        ovladačAlfreda.start();
+        Thread ovladacAlfreda = new Thread(alfred);
+        ovladacAlfreda.setName("Alfred");
+        ovladacAlfreda.start();
 
         System.out.println("Happy end hlavního vlákna");
 
