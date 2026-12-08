@@ -12,8 +12,6 @@ public class DaemonsIntro {
         add.setDaemon(true);
         add.start();
 
-
-
         Thread.sleep(5000);
         System.out.println("Main is done");
     }
