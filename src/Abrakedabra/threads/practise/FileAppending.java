@@ -1,6 +1,5 @@
 package Abrakedabra.threads.practise;
 
-import com.formdev.flatlaf.IntelliJTheme;
 
 import java.io.BufferedWriter;
 import java.io.FileWriter;
